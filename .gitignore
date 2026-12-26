@@ -1,0 +1,45 @@
+# C++
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.pdb
+*.ilk
+*.a
+*.so
+a.out
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# JavaScript / TypeScript
+node_modules/
+dist/
+build/
+.next/
+.vite/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
